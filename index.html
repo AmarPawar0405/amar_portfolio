@@ -1,0 +1,405 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Amar Pawar | Java Full Stack Developer</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+
+    <style>
+      body {
+        font-family: "Inter", sans-serif;
+        scroll-behavior: smooth;
+        background: #020617;
+      }
+      .text-blue-600 underline {
+        text-decoration: none;
+      }
+
+      .glow {
+        box-shadow: 0 0 40px rgba(6, 182, 212, 0.35);
+      }
+
+      .gradient-text {
+        background: linear-gradient(90deg, #38bdf8, #06b6d4, #14b8a6);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+
+      .floating {
+        animation: float 6s ease-in-out infinite;
+      }
+
+      @keyframes float {
+        0%,
+        100% {
+          transform: translateY(0);
+        }
+        50% {
+          transform: translateY(-12px);
+        }
+      }
+
+      .card {
+        background: #0f172a;
+        border: 1px solid #1e293b;
+        transition: 0.4s;
+      }
+
+      .card:hover {
+        transform: translateY(-8px);
+        border-color: #22d3ee;
+      }
+    </style>
+  </head>
+
+  <body class="text-gray-100 overflow-x-hidden">
+    <!-- NAVBAR -->
+
+    <nav
+      class="fixed top-0 w-full z-50 bg-black/40 backdrop-blur border-b border-slate-800"
+    >
+      <div
+        class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center"
+      >
+        <h1 class="text-2xl font-black">
+          Amar<span class="text-cyan-400">.</span>
+        </h1>
+
+        <div class="hidden md:flex gap-8 text-gray-300 font-medium">
+          <a href="#about" class="hover:text-cyan-400">About</a>
+
+          <a href="#skills" class="hover:text-cyan-400">Skills</a>
+
+          <a href="#experience" class="hover:text-cyan-400">Experience</a>
+
+          <a href="#projects" class="hover:text-cyan-400">Projects</a>
+
+          <a href="#education" class="hover:text-cyan-400">Education</a>
+
+          <a href="#contact" class="hover:text-cyan-400">Contact</a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- HERO -->
+
+    <section
+      class="min-h-screen flex items-center justify-center text-center px-6 relative"
+    >
+      <div
+        class="absolute inset-0 opacity-30 bg-[radial-gradient(circle_at_top,_#06b6d4,_transparent_60%)]"
+      ></div>
+
+      <div class="relative z-10" data-aos="zoom-in" data-aos-duration="1200">
+        <h1 class="text-5xl md:text-7xl font-black mb-6 floating">
+          Hi, I'm
+
+          <span class="gradient-text"> Amar Pawar </span>
+        </h1>
+
+        <p class="text-2xl md:text-3xl font-semibold mb-6">
+          <span id="typed" class="text-cyan-400"></span>
+        </p>
+
+        <p class="max-w-3xl mx-auto text-gray-400 mb-10 text-lg">
+          Java Full Stack Developer specializing in Spring Boot, React.js,
+          Node.js, MySQL and MongoDB. Passionate about developing scalable
+          applications, secure APIs and modern web solutions.
+        </p>
+
+        <div class="flex flex-wrap justify-center gap-6">
+          <a
+            href="Amarpawaśr (1).pdf"
+            class="px-8 py-4 bg-cyan-500 rounded-xl font-bold hover:bg-cyan-600 glow"
+          >
+            Download Resume
+          </a>
+
+          <a
+            href="#projects"
+            class="px-8 py-4 border border-slate-600 rounded-xl hover:bg-slate-800"
+          >
+            View Projects
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+
+    <section id="about" class="py-32 px-6 bg-slate-900">
+      <div class="max-w-5xl mx-auto" data-aos="fade-right">
+        <h2 class="text-4xl font-extrabold mb-6 gradient-text">About Me</h2>
+
+        <p class="text-gray-300 text-lg leading-relaxed">
+          Full Stack Developer skilled in Java, Spring Boot, React.js, Node.js,
+          MySQL and MongoDB. Experienced in building RESTful APIs, implementing
+          JWT authentication, designing scalable backend systems and creating
+          responsive user interfaces. Strong understanding of object-oriented
+          programming, database design, authentication systems and full-stack
+          application development.
+        </p>
+      </div>
+    </section>
+    <!-- SKILLS -->
+
+    <section id="skills" class="py-32 px-6">
+      <div class="max-w-6xl mx-auto" data-aos="fade-up">
+        <h2 class="text-4xl font-extrabold mb-16 gradient-text">
+          Technical Skills
+        </h2>
+
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+          <div class="card p-6 rounded-xl text-center">Java</div>
+
+          <div class="card p-6 rounded-xl text-center">Spring Boot</div>
+
+          <div class="card p-6 rounded-xl text-center">React.js</div>
+
+          <div class="card p-6 rounded-xl text-center">Node.js</div>
+
+          <div class="card p-6 rounded-xl text-center">Express.js</div>
+
+          <div class="card p-6 rounded-xl text-center">JavaScript</div>
+
+          <div class="card p-6 rounded-xl text-center">MySQL</div>
+
+          <div class="card p-6 rounded-xl text-center">MongoDB</div>
+
+          <div class="card p-6 rounded-xl text-center">REST APIs</div>
+
+          <div class="card p-6 rounded-xl text-center">JWT Authentication</div>
+
+          <div class="card p-6 rounded-xl text-center">Git & GitHub</div>
+
+          <div class="card p-6 rounded-xl text-center">Postman</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+
+    <section id="experience" class="py-32 px-6 bg-slate-900">
+      <div class="max-w-6xl mx-auto" data-aos="fade-up">
+        <h2 class="text-4xl font-extrabold mb-16 gradient-text">
+          Professional Experience
+        </h2>
+
+        <div class="grid md:grid-cols-2 gap-10">
+          <div class="card p-10 rounded-2xl">
+            <h3 class="text-2xl font-bold mb-3">
+              Java Full Stack Developer Trainee
+            </h3>
+
+            <p class="text-cyan-400 font-semibold mb-2">Giris Tech Hub, Pune</p>
+
+            <p class="text-gray-500 mb-4">Aug 2025 – Mar 2026</p>
+
+            <ul class="text-gray-300 space-y-2">
+              <li>• Developed responsive web applications using React.js.</li>
+
+              <li>
+                • Built backend services using Java, Spring Boot and Node.js.
+              </li>
+
+              <li>
+                • Designed REST APIs with validation and exception handling.
+              </li>
+
+              <li>• Implemented JWT Authentication and Role-Based Access.</li>
+
+              <li>• Worked with MySQL and MongoDB databases.</li>
+
+              <li>• Used Git, GitHub and Postman in development workflows.</li>
+            </ul>
+          </div>
+
+          <div class="card p-10 rounded-2xl">
+            <h3 class="text-2xl font-bold mb-3">Software Development Intern</h3>
+
+            <p class="text-cyan-400 font-semibold mb-2">Numetry Technologies</p>
+
+            <p class="text-gray-500 mb-4">Feb 2024 – Aug 2024</p>
+
+            <ul class="text-gray-300 space-y-2">
+              <li>• Built responsive user interfaces.</li>
+
+              <li>• Worked with HTML, CSS and JavaScript.</li>
+
+              <li>• Collaborated using Git.</li>
+
+              <li>• Debugged frontend issues.</li>
+
+              <li>• Improved website usability and performance.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+
+    <section id="projects" class="py-32 px-6">
+      <div class="max-w-6xl mx-auto" data-aos="zoom-in">
+        <h2 class="text-4xl font-extrabold mb-16 gradient-text">Projects</h2>
+
+        <div class="grid md:grid-cols-2 gap-10">
+          <div class="card p-10 rounded-2xl">
+            <h3 class="text-2xl font-bold mb-3">Library Management System</h3>
+
+            <p class="text-gray-400">
+              Built using Java, JDBC and MySQL. Implemented role-based
+              authentication, book management, user management, exception
+              handling and database integration.
+            </p>
+          </div>
+
+          <div class="card p-10 rounded-2xl">
+            <h3 class="text-2xl font-bold mb-3">Authentication System</h3>
+
+            <p class="text-gray-400">
+              Developed secure authentication APIs using Node.js, Express.js,
+              JWT and MySQL. Implemented bcrypt encryption, refresh tokens and
+              role-based authorization.
+            </p>
+          </div>
+
+          <div class="card p-10 rounded-2xl">
+            <h3 class="text-2xl font-bold mb-3">REST API Development</h3>
+
+            <p class="text-gray-400">
+              Designed scalable RESTful APIs using Spring Boot with validation,
+              exception handling and database integration.
+            </p>
+          </div>
+
+          <div class="card p-10 rounded-2xl">
+            <h3 class="text-2xl font-bold mb-3">Full Stack Web Applications</h3>
+
+            <p class="text-gray-400">
+              Developed responsive web applications using React.js, Spring Boot,
+              Node.js, MySQL and MongoDB.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+
+    <section id="education" class="py-32 px-6 bg-slate-900">
+      <div class="max-w-5xl mx-auto" data-aos="fade-up">
+        <h2 class="text-4xl font-extrabold mb-16 gradient-text">Education</h2>
+
+        <div class="space-y-8">
+          <div class="card p-8 rounded-2xl">
+            <h3 class="text-2xl font-bold">Bachelor of Computer Science</h3>
+
+            <p class="text-cyan-400">
+              Vidya Pratishtan Commerce & Science College
+            </p>
+
+            <p class="text-gray-400">CGPA: 7.84</p>
+          </div>
+
+          <div class="card p-8 rounded-2xl">
+            <h3 class="text-xl font-bold">Higher Secondary Certificate</h3>
+
+            <p class="text-gray-400">75.20%</p>
+          </div>
+
+          <div class="card p-8 rounded-2xl">
+            <h3 class="text-xl font-bold">Secondary School Certificate</h3>
+
+            <p class="text-gray-400">81.40%</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+
+    <section id="contact" class="py-32 px-6">
+      <div class="max-w-4xl mx-auto text-center" data-aos="fade-up">
+        <h2 class="text-4xl font-extrabold mb-6 gradient-text">Contact</h2>
+
+        <p class="text-gray-400 mb-8">
+          Open to internships, full-time opportunities and collaborations.
+        </p>
+
+        <div class="space-y-4 text-lg">
+          <p>📧 amarpawar0405@gmail.com</p>
+
+          <p>📱 +91 9373857828</p>
+
+          <p>📍 Pune, Maharashtra, India</p>
+
+          <p>
+            🔗
+            <a
+              href="https://www.linkedin.com/in/amar-pawar-4a58a0249/"
+              target="_blank"
+              class="text-blue-600"
+            >
+              LinkedIn
+            </a>
+          </p>
+
+          <p>
+            💻
+            <a
+              href="https://github.com/AmarPawar0405"
+              target="_blank"
+              class="text-blue-600"
+            >
+              GitHub
+            </a>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer class="py-10 text-center text-gray-500 border-t border-slate-800">
+      © 2026 Amar Pawar • Java Full Stack Developer
+    </footer>
+
+    <!-- AOS -->
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <script>
+      AOS.init({
+        once: true,
+        duration: 1000,
+        easing: "ease-out-cubic",
+      });
+
+      new Typed("#typed", {
+        strings: [
+          "Java Full Stack Developer",
+          "Spring Boot Developer",
+          "React.js Developer",
+          "Backend Engineer",
+        ],
+
+        typeSpeed: 60,
+        backSpeed: 40,
+        loop: true,
+      });
+    </script>
+  </body>
+</html>
